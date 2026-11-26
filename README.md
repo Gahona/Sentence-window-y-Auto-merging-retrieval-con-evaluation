@@ -34,8 +34,8 @@ pip install -r requirements.txt
 ├── busqueda.py           # modelos LLM y embedding, plantilla y función de presentación
 ├── Sentence_Window.py    # pipeline sentence-window
 ├── Auto_merging.py       # pipeline auto-merging
-├── pruebas.py            # ejecuta el pipeline sentence-window con preguntas de prueba
-├── pruebas_am.py         # ejecuta el pipeline auto-merging con preguntas de prueba
+├── pruebas_SW.py            # ejecuta el pipeline sentence-window con preguntas de prueba
+├── pruebas_AM.py         # ejecuta el pipeline auto-merging con preguntas de prueba
 ├── evaluacion.py         # calcula hit rate y MRR de los dos pipelines
 ├── preguntas.json        # preguntas con archivo y página correctos
 └── requirements.txt      # dependencias del proyecto
@@ -47,8 +47,8 @@ pip install -r requirements.txt
 2. Construye los índices ejecutando los scripts de prueba. La primera ejecución tarda, porque calcula los embeddings de todos los fragmentos:
 
 ```bash
-python pruebas.py
-python pruebas_am.py
+python pruebas_WS.py
+python pruebas_AM.py
 ```
 
 3. Evalúa la recuperación de los dos pipelines:
